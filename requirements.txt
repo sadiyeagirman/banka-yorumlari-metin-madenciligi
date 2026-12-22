@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+pyarrow
+google-play-scraper
+langdetect
+torch
+transformers
+accelerate
+bertopic
+sentence-transformers

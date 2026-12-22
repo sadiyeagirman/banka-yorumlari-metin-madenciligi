@@ -1,0 +1,12 @@
+etiket,grup,yorum,olumsuz_yorum,ort_yildiz,olumsuz_oran,ci_alt,ci_ust,model_olumsuz_olasiligi
+Güncelleme sonrası açılmama ve çökme,Erişim ve teknik,1651,979,2.51,0.593,0.5691,0.6164,0.6915
+Genel memnuniyetsizlik / kullanışsız arayüz,Genel tepki,891,520,2.596,0.5836,0.551,0.6156,0.6115
+Müşteri hizmetlerine ulaşamama,Müşteri hizmetleri,835,461,2.7533,0.5521,0.5182,0.5855,0.5749
+Konu dışı (genel övgü vb.),Konu dışı,2128,452,4.0526,0.2124,0.1956,0.2303,0.2433
+NFC kimlik doğrulama,Erişim ve teknik,655,444,2.2168,0.6779,0.6411,0.7125,0.7238
+"Kredi kartı, limit ve hesap işlemleri",Kredi ve kart,709,438,2.402,0.6178,0.5815,0.6528,0.6875
+EFT/havale ücreti (maaş müşterisi),Ücretler,510,328,2.3157,0.6431,0.6006,0.6835,0.6814
+İşlem ücreti ve işlem sırasında donma,Ücretler,455,261,2.5956,0.5736,0.5278,0.6183,0.6449
+Para transferi ve ATM kesintileri,Ücretler,380,246,2.2526,0.6474,0.5981,0.6937,0.7302
+Sürekli hata mesajları,Erişim ve teknik,268,215,1.7313,0.8022,0.7504,0.8455,0.886
+Uygulamaya giriş yapamama,Erişim ve teknik,251,174,2.0637,0.6932,0.6336,0.747,0.802

@@ -1,0 +1,7 @@
+- **Veri:** 5 bankanın Google Play yorumları. 14.999 yorum; 4.518 tanesi konu analizine giren 1–2 yıldızlı şikâyet.
+- **Yöntem:** TF-IDF + NMF ile 12 şikâyet konusu keşfedildi, insan-okur adlarla etiketlendi, tüm yorumlara uygulanıp yıldızlarla birleştirildi.
+- **Bulgu 1:** Şikâyetlerin en büyük üç konusu: Güncelleme sonrası açılmama ve çökme (%24); Genel memnuniyetsizlik / kullanışsız arayüz (%13); Müşteri hizmetlerine ulaşamama (%12).
+- **Bulgu 2:** Konu grupları: Erişim ve teknik %43.8, Ücretler %20.0, Genel tepki %13.0, Müşteri hizmetleri %11.7, Kredi ve kart %11.4.
+- **Bulgu 3:** Bankaların en baskın şikâyet konusu: Akbank: Genel memnuniyetsizlik / kullanışsız arayüz (18.7%); Garanti BBVA: EFT/havale ücreti (maaş müşterisi) (20.9%); Yapı Kredi: Güncelleme sonrası açılmama ve çökme (25.4%); Ziraat Bankası: Güncelleme sonrası açılmama ve çökme (30.2%); İş Bankası: Güncelleme sonrası açılmama ve çökme (33.0%).
+- **Öncelikli sorun alanları (öncelik matrisi sağ üst):** NFC kimlik doğrulama.
+- **Sağlamlık:** BERTopic 11 konu buldu; NMF ile örtüşme NMI=0.165.
